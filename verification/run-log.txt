@@ -1,0 +1,71 @@
+Neon Danmaku verification run
+2026-12-28T12:55:24Z
+v24.22.1
+
+$ node verifier/verify.mjs workspace
+PASS initial_state
+PASS field_size
+PASS move_right
+PASS clamp_right_edge
+PASS focus_is_slower
+PASS clamp_bottom
+FAIL shooting_spawns_bullets
+PASS shot_cooldown_limits_rate
+PASS bullets_travel_up_and_cull
+FAIL first_wave_spawns
+FAIL enemies_descend_into_field
+FAIL enemies_fire_danmaku
+FAIL both_patterns_present
+FAIL later_waves_spawn
+FAIL enemy_killed_by_shots
+FAIL kill_adds_score
+FAIL hit_costs_a_life
+FAIL respawn_grants_invulnerability
+FAIL invulnerable_hit_ignored
+FAIL last_life_game_over
+FAIL graze_counts_once_and_scores
+FAIL bomb_clears_bullets
+FAIL bomb_consumed_and_protects
+PASS no_bomb_no_clear
+PASS pause_freezes_game
+PASS unpause_resumes
+PASS deterministic_same_seed
+FAIL clearing_wave5_wins
+FAIL bot_survives_opening_and_scores
+
+12 passed, 17 failed, 29 total
+exit=1
+
+$ node verifier/verify.mjs solution/workspace
+PASS initial_state
+PASS field_size
+PASS move_right
+PASS clamp_right_edge
+PASS focus_is_slower
+PASS clamp_bottom
+PASS shooting_spawns_bullets
+PASS shot_cooldown_limits_rate
+PASS bullets_travel_up_and_cull
+PASS first_wave_spawns
+PASS enemies_descend_into_field
+PASS enemies_fire_danmaku
+PASS both_patterns_present
+PASS later_waves_spawn
+PASS enemy_killed_by_shots
+PASS kill_adds_score
+PASS hit_costs_a_life
+PASS respawn_grants_invulnerability
+PASS invulnerable_hit_ignored
+PASS last_life_game_over
+PASS graze_counts_once_and_scores
+PASS bomb_clears_bullets
+PASS bomb_consumed_and_protects
+PASS no_bomb_no_clear
+PASS pause_freezes_game
+PASS unpause_resumes
+PASS deterministic_same_seed
+PASS clearing_wave5_wins
+PASS bot_survives_opening_and_scores
+
+29 passed, 0 failed, 29 total
+exit=0

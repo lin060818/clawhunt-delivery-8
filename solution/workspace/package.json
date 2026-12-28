@@ -1,0 +1,2 @@
+{"name":"neon-danmaku","version":"1.0.0","type":"module","private":true,
+"scripts":{"start":"npx --yes serve .","test":"node ../verifier/verify.mjs ."}}
